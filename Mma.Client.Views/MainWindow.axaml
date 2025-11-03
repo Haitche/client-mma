@@ -1,0 +1,133 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:presenters="clr-namespace:Mma.Client.Presentations;assembly=Mma.Client.Presentations"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="800"
+        Width="800" Height="900"
+        x:Class="Mma.Client.Views.MainWindow"
+        DataContext="{Binding RelativeSource={RelativeSource Self}}"
+        x:DataType="presenters:IMainView"
+        Title="Reservation client"
+        >
+    <Grid ColumnDefinitions="400,400" RowDefinitions="Auto,Auto,*">
+        <!-- Tabs Row -->
+        <TabControl Grid.Column="0" Grid.Row="0">
+            <TabItem Header="Occupation Actuel" FontSize="16">
+                <StackPanel Orientation="Vertical">
+                    <StackPanel Orientation="Horizontal">
+                        <Border Name="OccupationStatusBorder" Width="10" Height="30"  Margin="0,0,10,0"/>
+                        <TextBlock Name="RoomNameTextBlock" Text="{Binding RoomName}" FontSize="26" Margin="10"/>
+                    </StackPanel>
+                    <TextBlock Name="DateTodayTextBlock" Text="{Binding DateToday}" Margin="10"></TextBlock>
+                    <StackPanel Margin="0,20,0,20">
+                        <TextBlock Name="CurrentEventDescriptionTextBlock" Text="{Binding CurrentEvent.Description}" FontSize="25" Foreground="Red"></TextBlock>
+                        <TextBlock Name="CurrentEventTimeTextBlock" Text="{Binding CurrentEvent.TimeSlot}" FontSize="18"></TextBlock>
+                    </StackPanel>
+                    <StackPanel Margin="0,20,0,20">
+                        <TextBlock Name="NextEventTextBlock" Text="{Binding NextEvent.Description}" FontSize="25" Foreground="Black"></TextBlock>
+                        <TextBlock Name="NextEventTimeTextBlock" Text="{Binding NextEvent.TimeSlot}" FontSize="18"></TextBlock>    
+                    </StackPanel>
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="Demande de Reservation" FontSize="16">
+                <StackPanel Margin="0,10,0,10">
+                    <TextBlock Text="Votre matricule :" Height="30" FontSize="20"/>
+                    <TextBox Name="MatriculeTextBox" Watermark="Matricule" Height="30" Text=""/>
+                    <TextBlock Text="Date :" FontSize="20" Margin="5"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,10">
+                        <ComboBox Name="ReserverDayComboBox" Width="100" ItemsSource="{Binding Days}" />
+                        <ComboBox Name="ReserverMonthComboBox" Width="100" ItemsSource="{Binding Months}"/>
+                        <TextBox Name="ReserverYearTextBox" Watermark="year" FontSize="12" Width="100" Text="{Binding ReserverYear}" />
+                    </StackPanel>
+                    <TextBlock Text="Periode :" FontSize="20"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,10">
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                            <TextBlock Text="De" FontSize="15" Margin="5"/>
+                            <ComboBox Name="StartHoursComboBox" Width="70" Height="25" ItemsSource="{Binding Hours}" />
+                            <ComboBox Name="StartMinutesComboBox" Width="70" Height="25" ItemsSource="{Binding Minutes}" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                            <TextBlock Text="à" FontSize="15" Margin="5"/>
+                            <ComboBox Name="EndHoursComboBox" Width="70" Height="25" ItemsSource="{Binding Hours}" />
+                            <ComboBox Name="EndMinutesComboBox" Width="70" Height="25" ItemsSource="{Binding Minutes}"/>
+                        </StackPanel>
+                    </StackPanel>
+                    <TextBlock Text="Personnes attendues" Margin="0,10,0,10" FontSize="20"/>
+                    <StackPanel HorizontalAlignment="Left">
+                        <NumericUpDown Name="NumericPersonnesAttendues" Minimum="1" Maximum="20" Increment="1" Width="110" />
+                    </StackPanel>
+                    <TextBlock Text="Description" FontSize="20" Margin="0,10,0,10"/>
+                    <TextBox Name="DescriptionTextBlock" FontSize="12" Height="25"  />
+                    <TextBlock Text="Services à prévoir" FontSize="20" Margin="0,10,0,10"></TextBlock>
+                    <StackPanel Margin="25" Orientation="Horizontal">
+                        <ItemsControl ItemsSource="{Binding Services}" HorizontalAlignment="Left">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <StackPanel Orientation="Horizontal"/>
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Vertical">
+                                        <TextBlock Text="{Binding NomDeService}" FontSize="15" />
+                                        <ToggleButton Name="ToggleAddService" Width="40" Height="50" FontSize="16" Padding="10" Background="Blue" IsChecked="{Binding IsChecked, Mode=TwoWay}" />
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                    
+                    <Button Content="Réserver" Click="Button_OnReserver_Clicked" Background="Blue" Foreground="Black" FontSize="12" HorizontalAlignment="Center" HorizontalContentAlignment="Center" Width="280" Margin="0,10,0,10"/>
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="(Im/Ex)portation" FontSize="16">
+                <StackPanel Name="ExportImportPanel" Orientation="Vertical" Margin="10">
+                    <TextBlock Text="Matricule" FontSize="16"/>
+                    <TextBox Name="ImportExportMatriculeTextBox"
+                             Focusable="True"
+                             LostFocus="ImportExportMatriculeTextBox_OnLostFocus"
+                             FontSize="14"
+                             Width="200"/>
+                    <TextBlock Name="ImportExportErrorTextBlock" Foreground="Red"/>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                        <Button Name="ExportButton" Content="Exporter..." Click="OnExportButton_Click" IsEnabled="False" Margin="5"/>
+                        <Button Name="ImportButton" Content="Importer..." Click="OnImportButton_Click" IsEnabled="False" Margin="5"/>
+                    </StackPanel>
+                    
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+        <TextBlock
+            Grid.Column="0"
+            Grid.Row="1"
+            Margin="10,5,10,0"
+            Text="{Binding Error}"
+            Name="ErrorTextBlock"
+            Foreground="Red"
+            FontSize="14"
+            TextWrapping="Wrap" />
+        <StackPanel Grid.Column="1" Grid.Row="0" Grid.RowSpan="3" HorizontalAlignment="Stretch">
+            <StackPanel Orientation="Horizontal" MaxWidth="300" HorizontalAlignment="Stretch" Margin="0,20,0,20">
+                <ComboBox Name="DayComboBox" Width="100" ItemsSource="{Binding Days}" />
+                <ComboBox Name="MonthComboBox" Width="100" ItemsSource="{Binding Months}"/>
+                <TextBox Name="YearTextBox" Watermark="year" FontSize="12" Width="100" Text="{Binding Year}"/>
+                <Button Click="Button_OnChange_Clicked" Width="50" Height="30" Content="->"></Button>
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Stretch">
+               <ListBox ItemsSource="{Binding TimeSlots }" Margin="0,24,0,0" Background="White">
+                   <ListBox.ItemTemplate >
+                       <DataTemplate>
+                           <StackPanel Orientation="Horizontal" HorizontalAlignment="Stretch">
+                               <TextBlock Text="{Binding FormattedTime}" Width="100" TextAlignment="Left" IsHitTestVisible="False"/>
+                               <TextBlock Background="{Binding BackGroundColor}" Width="300" HorizontalAlignment="Stretch"/>
+                           </StackPanel>
+                       </DataTemplate>
+                   </ListBox.ItemTemplate>
+               </ListBox> 
+            </StackPanel>
+        </StackPanel>
+        
+    </Grid>
+</Window>

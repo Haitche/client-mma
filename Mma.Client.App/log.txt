@@ -1,0 +1,28 @@
+2024-11-17 12:33:48.575 +01:00 [INF] Launching app
+2024-11-17 12:34:00.869 +01:00 [INF] Launching app
+2024-12-09 16:51:57.104 +01:00 [INF] Launching app
+2024-12-09 16:51:57.128 +01:00 [INF] Using database repository
+2024-12-09 16:54:26.350 +01:00 [INF] Launching app
+2024-12-09 16:54:26.372 +01:00 [INF] Using database repository
+2024-12-09 16:57:34.050 +01:00 [INF] Launching app
+2024-12-09 16:57:34.069 +01:00 [INF] Using database repository
+2024-12-09 16:57:35.005 +01:00 [INF] Assembled dependancies
+2024-12-14 10:47:08.805 +01:00 [INF] Launching app
+2024-12-14 10:47:08.821 +01:00 [INF] Using database repository
+2024-12-14 10:47:10.530 +01:00 [INF] Assembled dependancies
+2024-12-14 10:49:03.405 +01:00 [INF] Launching app
+2024-12-14 10:49:03.462 +01:00 [INF] Using database repository
+2024-12-14 10:49:06.000 +01:00 [INF] Assembled dependancies
+2024-12-15 16:59:27.986 +01:00 [INF] Launching app
+2024-12-15 16:59:28.004 +01:00 [INF] Using database repository
+2024-12-15 17:00:03.395 +01:00 [INF] Launching app
+2024-12-15 17:00:03.410 +01:00 [INF] Using database repository
+2024-12-15 17:00:06.647 +01:00 [INF] Assembled dependancies
+2024-12-15 22:47:57.941 +01:00 [INF] Launching app
+2024-12-15 22:47:57.958 +01:00 [INF] Using database repository
+2024-12-15 22:48:01.194 +01:00 [INF] Assembled dependancies
+2024-12-22 18:39:44.537 +01:00 [INF] Launching app
+2024-12-22 18:39:44.571 +01:00 [INF] Using database repository
+2024-12-22 18:39:47.611 +01:00 [INF] Assembled dependancies
+2024-12-22 18:40:01.542 +01:00 [INF] Main window closed.
+2024-12-22 18:40:01.544 +01:00 [INF] Database connection closed.

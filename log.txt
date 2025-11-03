@@ -1,0 +1,67 @@
+2024-12-09 16:38:24.107 +01:00 [INF] Launching app
+2024-12-09 16:38:24.123 +01:00 [INF] Using database repository
+2024-12-09 16:44:03.427 +01:00 [ERR] Errors in command-line args detected
+2024-12-09 16:45:29.153 +01:00 [INF] Launching app
+2024-12-09 16:45:29.186 +01:00 [INF] Using database repository
+2024-12-09 16:45:53.309 +01:00 [INF] Launching app
+2024-12-09 16:45:53.337 +01:00 [INF] Using database repository
+2024-12-09 16:49:17.703 +01:00 [INF] Launching app
+2024-12-09 16:49:17.725 +01:00 [INF] Using database repository
+2025-08-15 02:38:52.916 +02:00 [INF] Launching app
+2025-08-17 17:51:58.248 +02:00 [INF] Launching app
+2025-08-17 17:51:58.269 +02:00 [INF] Using database repository
+2025-08-17 17:51:58.270 +02:00 [ERR] Error while launching app
+System.InvalidOperationException: Connection has not been created. Call CreateConnection() first.
+   at Mma.Client.Infrastructures.factories.DbConnectionFactory.GetConnection() in C:\DevWeb\BLOC2\2024-2025\UE36-ACTIVITE_INTEGRATIVE\PROJET\Iteration_2\mma-client\Mma.Client.Infrastructures\Factories\DbConnectionFactory.cs:line 39
+   at Mma.Client.App.App.<>c__DisplayClass3_0.<OnFrameworkInitializationCompleted>b__1(Options options) in C:\DevWeb\BLOC2\2024-2025\UE36-ACTIVITE_INTEGRATIVE\PROJET\Iteration_2\mma-client\Mma.Client.App\App.axaml.cs:line 77
+2025-08-17 17:53:08.237 +02:00 [INF] Launching app
+2025-08-17 17:53:08.265 +02:00 [INF] Using database repository
+2025-08-17 17:53:09.300 +02:00 [INF] Created storage
+2025-08-17 17:53:10.348 +02:00 [INF] Assembled dependancies
+2025-08-17 18:04:17.464 +02:00 [INF] Main window closed.
+2025-08-17 18:04:17.464 +02:00 [INF] Closing database connection
+2025-08-17 18:04:30.932 +02:00 [INF] Launching app
+2025-08-17 18:04:30.953 +02:00 [INF] Using database repository
+2025-08-17 18:04:31.319 +02:00 [ERR] Error while launching app
+MySqlConnector.MySqlException (0x80004005): Access denied for user 'E200040'@'192.168.126.8' (using password: YES)
+   at MySqlConnector.Core.ServerSession.ReceiveReplyAsync(IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1081
+   at MySqlConnector.Core.ServerSession.SendClearPasswordAsync(String password, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 931
+   at MySqlConnector.Core.ServerSession.SwitchAuthenticationAsync(ConnectionSettings cs, String password, PayloadData payload, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 900
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 539
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 697
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 702
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 116
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 150
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 1092
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 567
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 522
+   at Mma.Client.Infrastructures.factories.DbConnectionFactory.CreateConnection() in C:\DevWeb\BLOC2\2024-2025\UE36-ACTIVITE_INTEGRATIVE\PROJET\Iteration_2\mma-client\Mma.Client.Infrastructures\Factories\DbConnectionFactory.cs:line 35
+   at Mma.Client.App.App.<>c__DisplayClass3_0.<OnFrameworkInitializationCompleted>b__1(Options options) in C:\DevWeb\BLOC2\2024-2025\UE36-ACTIVITE_INTEGRATIVE\PROJET\Iteration_2\mma-client\Mma.Client.App\App.axaml.cs:line 76
+2025-08-17 18:05:10.568 +02:00 [INF] Launching app
+2025-08-17 18:05:10.597 +02:00 [INF] Using database repository
+2025-08-17 18:05:11.034 +02:00 [INF] Created storage
+2025-08-17 18:05:11.527 +02:00 [INF] Assembled dependancies
+2025-08-17 22:17:13.937 +02:00 [INF] Launching app
+2025-08-17 22:17:13.967 +02:00 [INF] Using database repository
+2025-08-17 22:17:14.401 +02:00 [ERR] Échec des vérifications de la base de données.
+MySqlConnector.MySqlException (0x80004005): Access denied for user 'E200040'@'192.168.126.8' (using password: YES)
+   at MySqlConnector.Core.ServerSession.ReceiveReplyAsync(IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1081
+   at MySqlConnector.Core.ServerSession.SendClearPasswordAsync(String password, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 931
+   at MySqlConnector.Core.ServerSession.SwitchAuthenticationAsync(ConnectionSettings cs, String password, PayloadData payload, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 900
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 539
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 697
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 702
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 116
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 150
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 1092
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 567
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 522
+   at Mma.Client.Infrastructures.factories.DbConnectionFactory.CreateConnection() in C:\DevWeb\BLOC2\2024-2025\UE36-ACTIVITE_INTEGRATIVE\PROJET\Iteration_2\mma-client\Mma.Client.Infrastructures\Factories\DbConnectionFactory.cs:line 35
+   at Mma.Client.App.App.ProbeDatabase(DbConnectionFactory factory, String providerName, String roomId) in C:\DevWeb\BLOC2\2024-2025\UE36-ACTIVITE_INTEGRATIVE\PROJET\Iteration_2\mma-client\Mma.Client.App\App.axaml.cs:line 204
+   at Mma.Client.App.App.<>c__DisplayClass3_0.<OnFrameworkInitializationCompleted>b__1(Options options) in C:\DevWeb\BLOC2\2024-2025\UE36-ACTIVITE_INTEGRATIVE\PROJET\Iteration_2\mma-client\Mma.Client.App\App.axaml.cs:line 81
+2025-08-17 22:25:05.570 +02:00 [INF] Launching app
+2025-08-17 22:25:05.599 +02:00 [INF] Using database repository
+2025-08-17 22:25:06.010 +02:00 [ERR] Failed to create connection to DB
+2025-08-17 22:25:06.010 +02:00 [ERR] Error while launching app
+System.ApplicationException: couldnt connect to Database provided.
+   at Mma.Client.App.App.<>c__DisplayClass3_0.<OnFrameworkInitializationCompleted>b__1(Options options) in C:\DevWeb\BLOC2\2024-2025\UE36-ACTIVITE_INTEGRATIVE\PROJET\Iteration_2\mma-client\Mma.Client.App\App.axaml.cs:line 79
